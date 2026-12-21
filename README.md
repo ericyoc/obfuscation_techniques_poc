@@ -137,6 +137,17 @@ Obfuscation should be used judiciously and in combination with other security me
 
 By understanding the strengths and limitations of obfuscation techniques, developers and security professionals can make informed decisions and adopt appropriate measures to protect their code while enabling necessary analysis and maintenance.
 
+## Community Reviews
+
+Have you explored or used this proof of concept? Your
+feedback on its technical approach, usability, and
+educational value is welcome.
+
+[![AI Lounge Reviews](https://ai.lounge.ai/api/review-badge/repo/ericyoc--obfuscation_techniques_poc)](https://ai.lounge.ai/member-repos/ericyoc--obfuscation_techniques_poc#reviews)
+
+[Submit a review on AI Lounge](https://ai.lounge.ai/review/repo/ericyoc--obfuscation_techniques_poc?via=maker)
+
+
 **Disclaimer**
 This repository is intended for educational and research purposes.
 
